@@ -1,0 +1,16 @@
+{
+  "name": "superdoc-deleted-paragraph-mark-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "superdoc": "2.4.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "vite": "^6.4.2"
+  }
+}
